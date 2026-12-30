@@ -9,6 +9,7 @@ Informatics engineering graduate (software engineering, June 2026) building mach
 | Construction safety detection | YOLOv8 safety-equipment detection, sound classification and a desktop GUI (final-year project) | [code](https://github.com/fadimosha7-coder/construction-safety-detection) |
 | Grain classifier robustness | Transfer learning on 180 of my own photos; an external test showed my "improved" model was not better | [code](https://github.com/fadimosha7-coder/grain-classifier-robustness) |
 | Arduino + computer vision | Gesture-controlled light (MediaPipe) and a smart irrigation system | [code](https://github.com/fadimosha7-coder/arduino-cv-projects) |
+| Arabic RAG search | BM25 search API with FastAPI, Docker and CI; evaluated against E5 and Hybrid retrieval | [code](https://github.com/fadimosha7-coder/arabic-rag-search) |
 
 ## How I work
 Leakage checks, several seeds, external test sets, and decision rules written before running experiments.
